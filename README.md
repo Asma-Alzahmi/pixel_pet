@@ -39,4 +39,3 @@ A lightweight desktop pixel pet that stays on top of your windows, animates betw
 
 The project intentionally includes only the source code and the single `images/` asset folder. Packaged executables, ZIP archives, duplicate pet applications, build output, and personal files are excluded.
 
-![Demo](./images/Awake1.PNG)
